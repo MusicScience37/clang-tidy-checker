@@ -67,14 +67,14 @@ trio = ["trio (>=0.32.0)"]
 
 [[package]]
 name = "approval-utilities"
-version = "21.1.2"
+version = "21.1.3"
 description = "Utilities for your production code that work well with approvaltests"
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "approval_utilities-21.1.2-py3-none-any.whl", hash = "sha256:3f761d6fbea0b03cec8e9bbce0cf4e8b269ffb2bdcf2131a9893b01c2ad91740"},
-    {file = "approval_utilities-21.1.2.tar.gz", hash = "sha256:b3b65a4df3286ce6783bd00e0a36785faed18e0f6b265b0afe595fb86a47bb7c"},
+    {file = "approval_utilities-21.1.3-py3-none-any.whl", hash = "sha256:ac7ba41560aa074ad7601e18e989a01b63d23b5e352bb3f768ea55dffdd25856"},
+    {file = "approval_utilities-21.1.3.tar.gz", hash = "sha256:b07215c5807793687645b9fbc95b1eb49749a696ba2c8824d707d5c49ca09ece"},
 ]
 
 [package.dependencies]
@@ -82,19 +82,19 @@ typing_extensions = ">=4.16.0"
 
 [[package]]
 name = "approvaltests"
-version = "21.1.2"
+version = "21.1.3"
 description = "Assertion/verification library to aid testing"
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "approvaltests-21.1.2-py3-none-any.whl", hash = "sha256:5fbf1b2dfd17acf6453e654f7691255147e2274111ebfaef37ef0e7209567057"},
-    {file = "approvaltests-21.1.2.tar.gz", hash = "sha256:73fbd27ca00b308bd13db67954713f4f630675bee2fef86f6ebbebddf751f45a"},
+    {file = "approvaltests-21.1.3-py3-none-any.whl", hash = "sha256:41793670c26623fab79fec38db30b4e0a7082992ee9fa9dda622c50bb1d0f8fb"},
+    {file = "approvaltests-21.1.3.tar.gz", hash = "sha256:de01c64d87c835087ebe5c5ee93d8ac083c26e923e6916d0d0b1a69587ee0afc"},
 ]
 
 [package.dependencies]
 allpairspy = ">=2.1.0"
-approval_utilities = "21.1.2"
+approval_utilities = "21.1.3"
 beautifulsoup4 = ">=4.9.0"
 empty-files = ">=0.0.3"
 mock = ">=5.1.0"
@@ -173,14 +173,14 @@ files = [
 
 [[package]]
 name = "astroid"
-version = "4.4.0"
+version = "4.4.1"
 description = "An abstract syntax tree for Python with inference support."
 optional = false
 python-versions = ">=3.11.0"
 groups = ["dev"]
 files = [
-    {file = "astroid-4.4.0-py3-none-any.whl", hash = "sha256:0bd494e22eacc286a3bf37cc3b3e61bc99adc5c05dbf510c86fb66ef3d6ef74d"},
-    {file = "astroid-4.4.0.tar.gz", hash = "sha256:71209faedbcdf7e1dac69e371fcc243bc17fbed08c605e6578bb706bb8408b6a"},
+    {file = "astroid-4.4.1-py3-none-any.whl", hash = "sha256:0f15267ff8cc4b99161b46e610303f600d2b0525dc1ff06e9d0f1d725b38f4e8"},
+    {file = "astroid-4.4.1.tar.gz", hash = "sha256:952df3bf8027f232a88cbb723d76add49f3f1a6a6876052489154b835095c82b"},
 ]
 
 [[package]]
@@ -726,14 +726,14 @@ requests = "*"
 
 [[package]]
 name = "filelock"
-version = "4.3.3"
+version = "4.4.1"
 description = "A platform independent file lock."
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "filelock-4.3.3-py3-none-any.whl", hash = "sha256:a03c1dac54ffe24bd0e8478b37aa19d8f89186a9ccc90e2acac88ad809deb3b3"},
-    {file = "filelock-4.3.3.tar.gz", hash = "sha256:91d2427a74e2a5e78a1c94fc348dc8803b5f3f64dc5d6e6bab10bad29278650f"},
+    {file = "filelock-4.4.1-py3-none-any.whl", hash = "sha256:ad75cb203ffab4d77b81f1f11fa50bde1000738861b75e86aa28e101c2616e97"},
+    {file = "filelock-4.4.1.tar.gz", hash = "sha256:d56f9fd017c8ca443c70e44615f6c7f02d7396d302520ea9f8af01ce646fc28b"},
 ]
 
 [[package]]
@@ -1436,14 +1436,14 @@ re2 = ["google-re2 (>=1.1)"]
 
 [[package]]
 name = "platformdirs"
-version = "4.14.9"
+version = "4.14.10"
 description = "A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`."
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "platformdirs-4.14.9-py3-none-any.whl", hash = "sha256:d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea"},
-    {file = "platformdirs-4.14.9.tar.gz", hash = "sha256:c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d"},
+    {file = "platformdirs-4.14.10-py3-none-any.whl", hash = "sha256:07e98f10d92bf06a67da3ed7c0ddaf972b44d2325294e42e63bf7ac56eb98207"},
+    {file = "platformdirs-4.14.10.tar.gz", hash = "sha256:4c3da89ceb5c706064290a7c1e38bda618f8efeeecb10b738312a35ed6d9e2f0"},
 ]
 
 [[package]]
@@ -1582,18 +1582,18 @@ windows-terminal = ["colorama (>=0.4.6)"]
 
 [[package]]
 name = "pylint"
-version = "4.1.5"
+version = "4.2.0"
 description = "python code static checker"
 optional = false
-python-versions = ">=3.10.0"
+python-versions = ">=3.11.0"
 groups = ["dev"]
 files = [
-    {file = "pylint-4.1.5-py3-none-any.whl", hash = "sha256:37de19e5e6c853c832ca6e7a619cecf4ba595fd4e27a4bbc576e8f29a09dcd8d"},
-    {file = "pylint-4.1.5.tar.gz", hash = "sha256:e6f1b42eefe7ac926ea0eb50f9528466610e6d77144a3e32357b992aa1adc6d5"},
+    {file = "pylint-4.2.0-py3-none-any.whl", hash = "sha256:a27a8965acb8192949c409a144dec02b59d33c274f9637be8aa0f01bc8a6aed5"},
+    {file = "pylint-4.2.0.tar.gz", hash = "sha256:6549f5534b6236aaa0848657a049b1a87cf95613f2bc7927aeb8301f744307d2"},
 ]
 
 [package.dependencies]
-astroid = ">=4.3.4,<=4.4"
+astroid = ">=4.4.1,<=4.5"
 colorama = {version = ">=0.4.5", markers = "sys_platform == \"win32\""}
 dill = {version = ">=0.3.7", markers = "python_version >= \"3.12\""}
 isort = ">=5,<5.13 || >5.13,<10"
@@ -1697,14 +1697,14 @@ testing = ["process-tests", "pytest-xdist", "virtualenv"]
 
 [[package]]
 name = "python-discovery"
-version = "1.9.10"
+version = "1.9.11"
 description = "Python interpreter discovery"
 optional = false
 python-versions = ">=3.9"
 groups = ["dev"]
 files = [
-    {file = "python_discovery-1.9.10-py3-none-any.whl", hash = "sha256:c58a4bdba347a890db32a2d715025aa7445436dddd117614f1199de00a3d04b9"},
-    {file = "python_discovery-1.9.10.tar.gz", hash = "sha256:048422aae4cada8777488c9925f653e6831130016fa0809d6e07fa2c87df5dd1"},
+    {file = "python_discovery-1.9.11-py3-none-any.whl", hash = "sha256:d6807cc4100f1479bf06e0758bccd07e51781da9562cae90ab24252516f0fc66"},
+    {file = "python_discovery-1.9.11.tar.gz", hash = "sha256:08c3b3f48ddd712f537bd7b85998529fadcc258102aaa859f2f9fcc8ee3d479e"},
 ]
 
 [package.dependencies]
@@ -2417,14 +2417,14 @@ zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 
 [[package]]
 name = "uvicorn"
-version = "0.55.0"
+version = "0.56.0"
 description = "The lightning-fast ASGI server."
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "uvicorn-0.55.0-py3-none-any.whl", hash = "sha256:bee604c5af6e15fb0584913c632b222c09db1048c26fc05053203207c4b9e37d"},
-    {file = "uvicorn-0.55.0.tar.gz", hash = "sha256:b65ae5f0f30cdcbc26a104b93d7d19723aa5f46fec3915a6c247d5795449331c"},
+    {file = "uvicorn-0.56.0-py3-none-any.whl", hash = "sha256:978b4f27e7959078085df9213cc290aa1e3eb03de47dbee9dc3522dbd861827d"},
+    {file = "uvicorn-0.56.0.tar.gz", hash = "sha256:060a22a20146effda0dc29a84b500504a5645f357b796f2e53c075b39c3ca440"},
 ]
 
 [package.dependencies]
@@ -2436,14 +2436,14 @@ standard = ["httptools (>=0.8.0)", "python-dotenv (>=0.13)", "pyyaml (>=5.1)", "
 
 [[package]]
 name = "virtualenv"
-version = "21.16.0"
+version = "21.17.1"
 description = "Virtual Python Environment builder"
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "virtualenv-21.16.0-py3-none-any.whl", hash = "sha256:99bff8fa0105f9a18ce53d2e5e64c9c5a9014c085df3789634f794e347677623"},
-    {file = "virtualenv-21.16.0.tar.gz", hash = "sha256:7a8d8b57159e6db1079a22a0e18fde320ff542a007dabe14737eb9e3d3d232fc"},
+    {file = "virtualenv-21.17.1-py3-none-any.whl", hash = "sha256:0be32e2cdd137f3691eba6c7fd830f3dfc9fd73418c1c0e893c18560790e22b3"},
+    {file = "virtualenv-21.17.1.tar.gz", hash = "sha256:e8a04a0e78bd20b30d4c240c7b67fdb763f3d0bb84bb6cf845666d47784e7754"},
 ]
 
 [package.dependencies]
